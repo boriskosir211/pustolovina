@@ -283,27 +283,50 @@ body.clean .leaflet-bottom{margin-bottom:0}
 body.clean #clx{display:flex}
 #clc{position:absolute;left:10px;bottom:calc(34px + env(safe-area-inset-bottom,0px));z-index:960;display:none;padding:8px 12px;border-radius:14px;font-size:13px;color:var(--tx)}
 body.clean #clc{display:flex}
-.oi{width:34px;height:34px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
 .olb{background:rgba(15,23,42,.82)!important;color:#fff!important;border:0!important;font:600 11px system-ui,sans-serif!important;padding:2px 6px!important;border-radius:8px!important;box-shadow:none!important;max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.olb:before{display:none!important}
 .zlo .olb{display:none}
 .otg{display:inline-block;color:#fff;font-size:11px;font-weight:700;padding:1px 7px;border-radius:9px;margin:2px 0}
-.olg{background:rgba(15,23,42,.88);color:#fff;border-radius:12px;padding:7px 10px;font:12px system-ui,sans-serif;line-height:1.7}.olg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid #fff}
 .leaflet-top,.leaflet-bottom{z-index:400!important}
 .oi .ovs{position:absolute;right:-4px;top:-4px;width:16px;height:16px;border-radius:50%;background:#16a34a;color:#fff;font:700 11px/16px system-ui;text-align:center;border:1.5px solid #fff}.oi{position:relative}
-.olg{cursor:pointer;font-size:11px;padding:5px 9px;line-height:1.5}.olg.cl .ol2{display:none}.olg .ol1{font-weight:700}
 #ckm{position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:24px}.ckb{background:#fff;color:#0f172a;border-radius:22px;padding:22px;width:100%;max-width:340px;text-align:center;box-shadow:0 10px 40px #0008}.ckb button{display:block;width:100%;margin-top:10px;padding:16px;font-size:18px;border-radius:14px}.ckt{font-size:26px;font-weight:800}.cks{margin-top:6px;color:#475569}
 #px{position:fixed;left:10px;right:10px;bottom:calc(230px + env(safe-area-inset-bottom,0px));z-index:1500;display:none;align-items:center;gap:8px;background:#0f172a;color:#fff;border-radius:16px;padding:10px 12px;font-weight:600;box-shadow:0 4px 16px #0007}#px button{padding:9px 12px;border-radius:10px;font-size:14px;flex:none;width:auto!important;min-width:0}#px #pxn{width:42px!important;padding:9px 0}#px span{font-size:15px}
-.zfar .oo{transform:scale(.6)}.zvf .oo{display:none}
 #lyp{max-height:70vh;overflow:auto}.lsep{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:6px 4px 0}
 .leaflet-container{background:#e8eef2}body.dk .leaflet-container{background:#0f172a}
 .leaflet-tile-pane{transition:filter .3s}
 #lyp{width:200px;right:68px}#lyp .chip{white-space:nowrap;text-align:left;padding:12px 14px}
 .dkt{filter:invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.75)}
-.olg:not(.cl){margin-bottom:62px!important;margin-right:10px!important}.olg.cl{margin-right:10px!important;margin-bottom:10px!important}
 #lyp{gap:6px}#lyp .chip{margin:0!important;flex:none;min-height:46px;display:flex;align-items:center;justify-content:flex-start;line-height:1.2}
 #lyp .chip.tg::before{content:"○";display:inline-block;width:22px;opacity:.6}#lyp .chip.tg.on::before{content:"✓";opacity:1}
 .lsep{margin:8px 4px 0}
-.leaflet-control-attribution{font-size:9px!important;opacity:.75;max-width:60vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ===== v5.9 ===== */
+.oi{position:relative;box-sizing:border-box;border-radius:50%;border:2.5px solid #fff;background:radial-gradient(circle at 32% 22%,rgba(255,255,255,.42),rgba(255,255,255,0) 52%),var(--c);box-shadow:0 2px 7px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;flex:none}
+.oi.ap{border-style:dashed}
+.oi.fee{box-shadow:0 0 0 3px #fbbf24,0 3px 8px rgba(0,0,0,.5)}
+.clb{box-sizing:border-box;border-radius:50%;border:2px solid #fff;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px rgba(0,0,0,.45);flex:none}
+.clb b{width:calc(100% - 12px);height:calc(100% - 12px);border-radius:50%;background:var(--card);color:var(--tx);display:flex;align-items:center;justify-content:center;font:800 15px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.leaflet-marker-icon .clb,.leaflet-marker-icon .oi{animation:clpop .26s cubic-bezier(.2,1.2,.4,1)}
+@keyframes clpop{from{transform:scale(.55);opacity:0}}
+@media (prefers-reduced-motion:reduce){.leaflet-marker-icon .clb,.leaflet-marker-icon .oi{animation:none}}
+.leaflet-popup-content .otg{margin:3px 0}
+.leaflet-control-scale-line{text-shadow:none!important;font-size:11px;border-radius:0 0 4px 4px}
+.leaflet-container .leaflet-control-attribution{font-size:9px;line-height:1.3;max-width:100px;box-sizing:border-box;white-space:normal;text-align:right;padding:2px 6px;border-radius:8px 0 0 0;color:var(--tx)!important}
+.leaflet-control-attribution a{color:inherit!important;text-decoration:underline}
+button.olg{margin:0 10px 8px 0!important;padding:7px 11px;border-radius:12px;font-size:12px;background:rgba(15,23,42,.9);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+#cmpd{display:none}
+#lyp{top:calc(142px + env(safe-area-inset-top,0px));max-height:calc(100% - 196px - var(--bh))}
+#olp{position:absolute;right:68px;top:calc(142px + env(safe-area-inset-top,0px));width:232px;display:none;border-radius:18px;padding:12px 14px;z-index:910;color:var(--tx);font-size:14px;background:var(--card)}
+.olr{display:flex;align-items:center;gap:10px;margin-top:8px}.olr small{display:block;color:var(--mut);font-size:12px;line-height:1.25}.olr .oi,.olr .clb{margin:0 3px}
+body.clean #olp,body.clean .olg{display:none!important}
+#upb{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:8px;right:8px;z-index:1590;display:none;align-items:center;gap:10px;background:#1e3a8a;color:#fff;border-radius:16px;padding:10px 12px;font-weight:600;box-shadow:0 4px 16px rgba(0,0,0,.4)}#upb button{flex:none;padding:10px 14px}#upb #upn{color:#fff;background:rgba(255,255,255,.14)}
+#cki{max-width:118px;flex:none}
+.pa{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0 6px}
+.leaflet-popup-content .pa a{display:flex;align-items:center;justify-content:center;gap:5px;min-height:42px;padding:0 6px;border-radius:12px;background:var(--gl2);border:1px solid var(--ln);color:var(--tx);font-size:13px;font-weight:700;white-space:nowrap}
+.leaflet-popup-content .pa a.pm{background:var(--ac);color:var(--onac,#04241b);border-color:transparent}
+.pa .i3{width:auto;height:auto;background:none;box-shadow:none;margin:0}.pa .i3::before{display:none}.leaflet-popup-content .pa .i3 .ic{width:17px!important;height:17px!important;color:inherit!important;filter:none}
+.leaflet-popup-content .pl{display:block;font-size:13px;line-height:1.4;padding:6px 0 2px}.leaflet-popup-content .pl a{display:inline-block;padding:4px 2px}
+.leaflet-container a.leaflet-popup-close-button{width:38px;height:38px;font-size:22px;line-height:36px}
+.leaflet-popup-content{margin-right:22px!important}
 </style>
 </head>
 <body>
@@ -324,11 +347,13 @@ body.clean #clc{display:flex}
 <div id="frb" class="gl"><span id="fra">▲</span><div id="frt"></div><button id="frx" class="g">✕</button></div>
 <div id="tools" class="gl"><button id="bLoc" title="Moja lokacija">⌖</button><button id="bLy" title="Slojevi karte">🗂</button><button id="bPin" title="Spremi točku">🚩</button><button id="bMs" title="Planiraj rutu">📏</button><button id="bWx" title="Vremenska prognoza">🌤</button><button id="bTd" title="3D prikaz rute">🧊</button></div>
 <div id="lyp" class="gl"><button class="chip on" data-b="3">Moderna</button><button class="chip" data-b="0">Klasična</button><button class="chip" data-b="1">Teren</button><button class="chip" data-b="2">Satelit</button><button class="chip" data-b="4">Tamna</button><div class="lsep">Slojevi</div><button class="chip tg" id="ovH">Reljef</button><button class="chip tg" id="ovW">Staze (pješačke)</button></div>
+<div id="olp" class="gl"></div>
 <button id="bSos" title="Hitna pomoć">🆘 SOS</button>
 <div id="tt"></div>
 <div id="ckm"><div class="ckb"><div class="ckt" id="ckt">Jesi li ok?</div><div class="cks" id="cks">Dodirni ako je sve u redu.</div><button id="ckok">✓ Dobro sam</button><button id="ckhelp" class="r">Trebam pomoć</button><button id="cksms" class="g" style="display:none">Pošalji SMS kontaktu</button></div></div>
 <div id="px"><span id="pxt" style="flex:1"></span><button id="pxy">Posjećeno</button><button id="pxn" class="g">✕</button></div>
 <div id="al"><span id="alt" style="flex:1"></span><button id="alx" class="g">✕</button></div>
+<div id="upb"><span id="upt" style="flex:1"></span><button id="upy">Učitaj</button><button id="upn" class="g">✕</button></div>
 <div id="nv"><span id="na">▲</span><span id="nt" style="flex:1"></span><button id="nx" class="g">✕</button></div>
 <div id="bar" class="gl">
  <div class="st" id="sts" title="Dodirni za više podataka"><div><b id="d">0,00</b><span id="la">km</span></div><div><b id="t">00:00</b><span id="lb">vrijeme</span></div><div><b id="v">0,0</b><span id="lc">km/h</span></div><div><b id="g">0</b><span id="ld">m uspon</span></div></div>
@@ -340,8 +365,6 @@ body.clean #clc{display:flex}
 <div class="bt" style="margin-top:14px"><button id="scp">📋 Kopiraj</button><button id="ssh">📤 Podijeli lokaciju</button></div>
 <a class="call" href="tel:112">📞 Nazovi 112</a>
 <div class="it"><span>Kontakt za SMS<br><small id="smsn">nije postavljen</small></span><button id="bSmc" class="g">Postavi</button></div>
-<div class="it"><span>Ažuriranje aplikacije<br><small>Ako piše stara verzija, dodirni: briše spremljenu kopiju i učitava najnovije (treba internet).</small></span><button id="bUpd" class="g">Osvježi</button></div>
-<div class="it"><span>Provjera „Jesi li ok?”<br><small>Tijekom snimanja povremeno pita. Bez odgovora u 3 min priprema SMS kontaktu s tvojom zadnjom lokacijom.</small></span><select id="cki"><option value="0">Isključeno</option><option value="30">svakih 30 min</option><option value="60">svakih 60 min</option><option value="90">svakih 90 min</option></select></div>
 <button id="bSms" style="width:100%;margin-top:4px">SMS s mojom lokacijom</button>
 <p class="nt2">112 je jedinstveni broj hitnih službi. Za planinu i špilje reci da trebaš <b>HGSS</b>. Reci: tko si, koliko je ozlijeđenih, što se dogodilo i <b>koordinate</b> s ove stranice. Ostani na mjestu, ako je sigurno. Aplikacija treba GPS signal, a u dubokim špiljama i klisurama signala često nema.</p></div>
 <div id="wx"><button class="g" id="wxx" style="width:100%">← Natrag</button><h2>🌤 Vremenska prognoza</h2><div id="wxs" class="nt2"></div><div id="wxb">Učitavam…</div><p class="nt2">Izvor: Open-Meteo. Prognoza je okvirna, a u planini, klisurama i uz more vrijeme se brzo mijenja.</p></div>
@@ -374,6 +397,7 @@ body.clean #clc{display:flex}
 <div id="pf"><button class="g" id="pfx" style="width:100%;margin-bottom:12px">← Natrag</button><b>Profil visine</b><p id="pfi" style="color:var(--mut);font-size:13px"></p><canvas id="cv" width="640" height="400"></canvas></div>
 <div id="dr">
  <div class="hdr"><button class="g" id="drx">← Natrag</button><b>Pustolovina</b><span class="by" id="ver">by Košir</span></div>
+ <div class="it" style="margin-top:8px"><span>Nova verzija<br><small id="upds">Provjeri ima li novije na tvojoj stranici.</small></span><button id="bUpd" class="g">Osvježi</button></div>
  <button id="bPg2" class="g" style="width:100%;margin:8px 0 0;padding:14px">📈 Stranica Pregled (klizanje)</button>
  <button id="bSt" class="g" style="width:100%;margin:8px 0 0;padding:14px">📈 Moja statistika</button>
  <button id="bUi" class="g" style="width:100%;margin:8px 0 0;padding:14px">🎨 Prilagodi izgled</button>
@@ -386,6 +410,7 @@ body.clean #clc{display:flex}
  <label class="it"><span>Uvezene staze</span><input type="checkbox" id="ov2" checked></label>
  <h3>Dnevno svjetlo</h3><div class="it" id="sn"></div>
  <h3>Prije polaska</h3><div id="ck"></div>
+ <div class="it"><span>Provjera „Jesi li ok?”<br><small>Pita dok snimaš, a aplikacija je otvorena i zaslon upaljen. Poruku moraš poslati ti, aplikacija ne može sama. Zato uvijek nekome reci kamo ideš.</small></span><select id="cki"><option value="0">Isključeno</option><option value="30">30 min</option><option value="60">60 min</option><option value="90">90 min</option></select></div>
  <p class="nt2">Špilje i jame bez uređenog obilaska: ne ulazi sam, bez kacige i dva izvora svjetla, i javi nekome kamo ideš.</p>
  <h3>Spremljeni izleti</h3><div id="tl"></div>
  <h3>Moje točke</h3><div id="wl"></div>
@@ -443,14 +468,15 @@ var CT=L.TileLayer.extend({createTile:function(c,done){
  return img}});
 
 var map=L.map('map',{zoomControl:false}).setView([45.0,13.95],8);map.attributionControl.setPrefix(false);
-var osm=new CT('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{k:'o',maxZoom:19,attribution:'© OpenStreetMap'});
-var topo=new CT('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{k:'t',maxZoom:17,attribution:'© OpenTopoMap, OSM'});
-var sat=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{k:'s',maxNativeZoom:18,maxZoom:20,attribution:'Esri World Imagery'});
-var voy=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{k:'e',maxNativeZoom:19,maxZoom:20,attribution:'Esri, HERE, Garmin, OpenStreetMap'});
-var drk=new CT('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{k:'o',maxZoom:19,className:'dkt',attribution:'© OpenStreetMap'});
+L.extend(L.Popup.prototype.options,{minWidth:236,maxWidth:258,autoPanPaddingTopLeft:[12,146],autoPanPaddingBottomRight:[74,222]});
+var osm=new CT('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{k:'o',maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'});
+var topo=new CT('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{k:'t',maxZoom:17,attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>, <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a>'});
+var sat=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{k:'s',maxNativeZoom:18,maxZoom:20,attribution:'© Esri, Maxar'});
+var voy=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{k:'e',maxNativeZoom:19,maxZoom:20,attribution:'© Esri, HERE, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'});
+var drk=new CT('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{k:'o',maxZoom:19,className:'dkt',attribution:'© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'});
 map.createPane('hill').style.zIndex=250;map.getPane('hill').style.mixBlendMode='multiply';map.getPane('hill').style.pointerEvents='none';
-var hill=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',{k:'h',pane:'hill',maxNativeZoom:16,maxZoom:20,opacity:.55,attribution:'Esri Hillshade'});
-var trl=new CT('https://tile.waymarkedtrails.org/hiking/{z}/{x}/{y}.png',{k:'w',maxNativeZoom:18,maxZoom:20,opacity:.9,attribution:'© Waymarked Trails'});
+var hill=new CT('https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}',{k:'h',pane:'hill',maxNativeZoom:16,maxZoom:20,opacity:.55,attribution:'reljef © Esri'});
+var trl=new CT('https://tile.waymarkedtrails.org/hiking/{z}/{x}/{y}.png',{k:'w',maxNativeZoom:18,maxZoom:20,opacity:.9,attribution:'staze © <a href="https://hiking.waymarkedtrails.org" target="_blank" rel="noopener">Waymarked Trails</a>'});
 osm.addTo(map);
 map.createPane('base').style.zIndex=150;
 var CO=[[45.55,13.49],[45.49,13.49],[45.43,13.52],[45.32,13.56],[45.23,13.59],[45.15,13.60],[45.08,13.63],[44.93,13.80],[44.87,13.84],[44.79,13.92],[44.90,14.05],[45.02,14.05],[45.14,14.17],[45.26,14.25],[45.34,14.31],[45.42,14.40],[45.55,14.45]];
@@ -459,10 +485,10 @@ var TW=[['Poreč',45.227,13.596],['Pula',44.867,13.848],['Rovinj',45.081,13.640]
 var fbL=L.layerGroup();TW.forEach(function(t){L.circleMarker([t[1],t[2]],{radius:3,color:'#555',weight:2,fillOpacity:1,interactive:false}).bindTooltip(t[0],{permanent:true,direction:'right',offset:[4,0]}).addTo(fbL)});
 function showFb(){if(!map.hasLayer(fbL))fbL.addTo(map)}
 function hideBoot(){var b=$("boot");if(b)b.remove();if(map.hasLayer(fbL))map.removeLayer(fbL)}
-osm.on("tileload",hideBoot);topo.on("tileload",hideBoot);sat.on("tileload",hideBoot);
+osm.on("tileload",hideBoot);topo.on("tileload",hideBoot);sat.on("tileload",hideBoot);voy.on("tileload",hideBoot);drk.on("tileload",hideBoot);
 osm.on("tileerror",function(){showFb();var b=$("boot");if(b){b.style.display="block";b.textContent="Prava karta se ne učitava (ovdje je samo shematska Istra). Otvori datoteku u Chromeu ili s objavljenog linka."}});
 setTimeout(function(){var b=$("boot");if(b&&b.textContent.indexOf("Učitavam")==0){showFb();b.textContent="Karta se sporo učitava. Provjeri internet."}},6000);
-var cavesL=L.layerGroup().addTo(map),impL=L.layerGroup().addTo(map),wpL=L.layerGroup().addTo(map),viewL=L.layerGroup().addTo(map);
+var impL=L.layerGroup().addTo(map),wpL=L.layerGroup().addTo(map),viewL=L.layerGroup().addTo(map);
 
 L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
 
@@ -471,24 +497,51 @@ var TY={cave:['🕳','Špilja'],fall:['💧','Vodopad'],flag:['🚩','Zastavica'
 function ico(t,ap,v){t=TY[t]?t:'flag';return L.divIcon({className:'',html:'<div class="pin t-'+t+(ap?' ap':'')+(v?' vis':'')+'">'+TY[t][0]+'</div>',iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-16]})}
 var OT={cave:{n:'Špilja',c:'#7c3aed',g:'<path d="M5 21V14a7 7 0 0 1 14 0v7z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 21v-5a3 3 0 0 1 6 0v5z" fill="#fff"/>'},
  pit:{n:'Jama',c:'#dc2626',g:'<ellipse cx="12" cy="7.5" rx="7" ry="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M12 11v9M8 16.5l4 4 4-4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'},
- fall:{n:'Vodopad',c:'#0284c7',g:'<path d="M12 3C8 9 6 12 6 15a6 6 0 0 0 12 0c0-3-2-6-6-12z" fill="#fff"/><path d="M9.5 15.5a2.6 2.6 0 0 0 2.5 2.4" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>'}};
-function osmK(o){if(o.t==='fall')return 'fall';var k=o.k==='sink'?'pit':o.k;if(!k){var n=(o.n||'').toLowerCase();if(/jama|ponor|vrtača|vrtaca|abis|foiba|pit\b|bezdan|sinkhole/.test(n))k='pit';else k='cave'}return OT[k]?k:'cave'}
-function osmIco(k,fee,ap,vis,oo){var d=OT[k];return L.divIcon({className:'',html:'<div class="oi'+(oo?' oo':'')+'" style="background:'+d.c+(ap?';border-style:dashed;opacity:.92':'')+(fee?';box-shadow:0 0 0 3px #fbbf24,0 2px 6px rgba(0,0,0,.5)':'')+'"><svg viewBox="0 0 24 24" width="22" height="22">'+d.g+'</svg>'+(vis?'<b class="ovs">✓</b>':'')+'</div>',iconSize:[34,34],iconAnchor:[17,17],popupAnchor:[0,-16]})}
+ unk:{n:'Vrsta nepoznata',c:'#64748b',g:'<path d="M8.6 9.2a3.4 3.4 0 1 1 5 3c-1 .6-1.6 1.2-1.6 2.5" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><circle cx="12" cy="18.6" r="1.6" fill="#fff"/>'},
+ fall:{n:'Vodopad',c:'#0284c7',g:'<path d="M12 3C8 9 6 12 6 15a6 6 0 0 0 12 0c0-3-2-6-6-12z" fill="#fff"/><path d="M9.5 15.5a2.6 2.6 0 0 0 2.5 2.4" fill="none" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>'},
+ sink:{n:'Vrtača',c:'#0d9488',g:'<path d="M4 6h16l-6 7v7h-4v-7z" fill="#fff"/>'}};
+var OSMF=J('osmfix',{});
+function nrm(t){return (t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')}
+/* granica HR/SI: [duljina, najsjevernija širina Hrvatske]. U slovenskom "jama" znači i špilja općenito, a "brezno" je okomito. */
+var HRN=[[13.4,45.58],[13.5,45.56],[13.58,45.485],[13.64,45.456],[13.68,45.445],[13.78,45.467],[13.82,45.437],[13.88,45.428],[13.92,45.452],[13.965,45.455],[13.98,45.512],[14,45.522],[14.07,45.489],[14.2,45.47],[14.22,45.498],[14.24,45.506],[14.27,45.486],[14.33,45.473],[14.4,45.5],[14.49,45.541],[14.5,45.592],[14.7,45.65]];
+function isSI(la,lo){for(var i=1;i<HRN.length;i++)if(lo<=HRN[i][0]){var a=HRN[i-1],b=HRN[i];return la>a[1]+(b[1]-a[1])*(lo-a[0])/(b[0]-a[0])+.012}return false}
+var RXJ=/\bjam(a|e|i|u|ica|ina)\b/,RXV=/\b(brezn\w*|bezdan\w*|fojb\w*|foib\w*|abiss\w*|pozzo|voragine|pothole|shaft|abyss|chasm)\b/,RXC=/\b(spilj\w*|pecin\w*|pec|poluspilj\w*|polupecin\w*|spodmol\w*|zijalk\w*|grott\w*|cavern\w*|caves?|hohle)\b/,RXO=/\bponor\w*\b/;
+/* k = vrsta, w = odakle to znamo */
+function osmC(o){if(o.t==='fall')return {k:'fall',w:''};var u=o.id&&OSMF[o.id];if(u)return {k:u,w:'Vrstu si označio ti.'};if(o.kk)return {k:o.kk,w:''};
+ if(o.s==='doline')return {k:'sink',w:''};
+ if(o.s==='pit')return {k:'pit',w:'Vrsta: oznaka u OpenStreetMapu.'};
+ var t=nrm((o.n||'')+' '+(o.x||'')),at=function(r){var q=t.search(r);return q<0?1e9:q},a=at(RXV),b=at(RXJ),d=at(RXC),j=b<1e9&&b<d,c=d<1e9&&d<b,dp=parseFloat(o.dp),ln=parseFloat(o.ln); /* odlučuje prva riječ: "Špilja iznad jame" je špilja */
+ if(a<1e9&&a<b&&a<d)return {k:'pit',w:'Vrsta: prema imenu.'};
+ if(j&&!isSI(o.la,o.lo))return {k:'pit',w:'Vrsta: prema imenu.'};
+ if(c)return {k:'cave',w:'Vrsta: prema imenu.'};
+ if(dp>0&&ln>0)return {k:dp/ln>=.7?'pit':'cave',w:'Vrsta: procjena iz dubine i duljine.'};
+ if(j)return {k:'cave',w:'Vrsta: prema imenu. U Sloveniji »jama« znači špilja općenito, pa može imati i okomit dio.'};
+ if(o.s==='ponor'||RXO.test(t))return {k:'pit',w:'Ponor: ovdje voda nestaje u podzemlje.'};
+ if(o.s)return {k:'sink',w:''};
+ return {k:'unk',w:'OpenStreetMap ne kaže je li ovo špilja ili jama.'}}
+function osmK(o){return osmC(o).k}
+function osmIco(k,fee,ap,vis,sz){var d=OT[k];sz=sz||34;var g=Math.round(sz*.65);return L.divIcon({className:'',html:'<div class="oi'+(ap?' ap':'')+(fee?' fee':'')+'" style="--c:'+d.c+';width:'+sz+'px;height:'+sz+'px"><svg viewBox="0 0 24 24" width="'+g+'" height="'+g+'">'+d.g+'</svg>'+(vis?'<b class="ovs">✓</b>':'')+'</div>',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-sz/2]})}
 var P=[
-{n:'Jama Baredine',t:'cave',w:'Nova Vas kod Poreča',i:'Dubina 132 m, 14 °C, vođeni obilazak oko 40 min.',la:45.2712,lo:13.6665,ap:0,q:'Jama Baredine Poreč'},
-{n:'Feštinsko kraljevstvo',t:'cave',w:'Feštini kod Žminja',i:'Uređena špilja, obilazak oko 20 min. Radno vrijeme je sezonsko.',la:45.14,lo:13.91,ap:1,q:'Feštinsko kraljevstvo Žminj'},
-{n:'Špilja Mramornica',t:'cave',w:'Brtonigla',i:'Uređena špilja kod Brtonigle.',la:45.40,lo:13.60,ap:1,q:'Špilja Mramornica Brtonigla'},
-{n:'Pazinska jama',t:'cave',w:'Pazin',i:'Ponor rijeke Pazinčice.',la:45.24,lo:13.93,ap:1,q:'Pazinska jama Pazin'},
-{n:'Romualdova špilja',t:'cave',w:'Limski kanal',i:'Navedena među istarskim špiljama.',la:45.13,lo:13.72,ap:1,q:'Romualdova špilja Limski kanal'},
-{n:'Zarečki krov',t:'fall',w:'Pazin',i:'Slap Pazinčice s prirodnim bazenom i špiljom ispod slapa, oko 500 m od pazinskog kaštela. Ljeti često presuši.',la:45.240,lo:13.930,ap:1,q:'Zarečki krov slap Pazin'},
-{n:'Slap Sopot',t:'fall',w:'Floričići kod Pićna',i:'Jedan od najviših slapova Istre, pad oko 30 m. Iza slapa je špilja u koju se može ući. Parking je kod slapa.',la:45.217,lo:14.050,ap:1,q:'Slap Sopot Floričići Pićan'}];
+{n:'Jama Baredine',t:'cave',kk:'pit',f:1,m:/baredin/,w:'Nova Vas kod Poreča',i:'Dubina 132 m, 14 °C, vođeni obilazak oko 40 min.',la:45.2712,lo:13.6665,ap:0,q:'Jama Baredine Poreč'},
+{n:'Feštinsko kraljevstvo',t:'cave',kk:'cave',f:1,m:/festin/,w:'Feštini kod Žminja',i:'Uređena špilja, obilazak oko 20 min. Radno vrijeme je sezonsko.',la:45.10308,lo:13.9364,ap:0,q:'Feštinsko kraljevstvo Žminj'},
+{n:'Špilja Mramornica',t:'cave',kk:'cave',f:1,m:/mramorn/,w:'Stancija Drušković, Brtonigla',i:'Uređena špilja, vođeni obilazak oko 30 min. Ulaz je niz strme stube. Radno vrijeme je sezonsko.',la:45.365,lo:13.622,ap:0,q:'Špilja Mramornica Brtonigla'},
+{n:'Pazinska jama',t:'cave',kk:'pit',m:/pazinsk\w* (jama|ponor)|abisso di pisino|foiba di pisino/,w:'Pazin, ispod kaštela',i:'Ponor rijeke Pazinčice. Ulaz je u dnu klanca, ispod stijene visoke oko 100 m. U podzemlje samo s vodičem.',la:45.2402,lo:13.9285,ap:0,q:'Pazinska jama Pazin'},
+{n:'Romualdova špilja',t:'cave',kk:'cave',m:/romuald/,w:'Limski kanal, Kanfanar',i:'Duga 105 m, s prastarim špiljskim slikama. Prema istra.hr zatvorena je za posjet do daljnjeg.',la:45.13,lo:13.72,ap:1,q:'Romualdova špilja Limski kanal'},
+{n:'Zarečki krov',t:'fall',m:/zareck/,w:'Zarečje kod Pazina',i:'Slap Pazinčice visok oko 10 m, s jezerom i polušpiljom ispod slapa. Oko 3 km od Pazina. Ljeti često presuši.',la:45.24892,lo:13.96135,ap:0,q:'Zarečki krov slap Pazin'},
+{n:'Slap Sopot',t:'fall',m:/sopot/,w:'Floričići kod Pićna',i:'Jedan od najviših slapova Istre, pad oko 25 m. Iza slapa je špilja u koju se može ući. Parking je u Floričićima, oko 400 m hoda.',la:45.21887,lo:14.04399,ap:0,q:'Slap Sopot Floričići Pićan'}];
 var X=[['Pazinski krov','slap u klisuri Pazinčice'],['Mala Peć','slapovi, ljeti presuše'],['Sentonina staza','slap s bistrom vodom'],['Crni Puc','prirodni bazen i slap'],['Bačva','slapovi']];
 var O=J('ovr',{}),PI=J('pinfo',{});
 function mq(q){return encodeURIComponent(q)}
 function links(la,lo,q){var s=la!=null?la+','+lo:q;return '<a href="https://www.google.com/maps?q='+mq(s)+'&t=k" target="_blank" rel="noopener">🛰 Satelit</a> · <a href="https://www.google.com/maps/dir/?api=1&destination='+mq(s)+'" target="_blank" rel="noopener">➜ Navigacija</a>'}
-function pl(p){var o=O[p.n];return o?{la:o[0],lo:o[1],ap:0}:{la:p.la,lo:p.lo,ap:p.ap}}
-function rP(){cavesL.clearLayers();P.forEach(function(p,i){var c=pl(p);
- L.marker([c.la,c.lo],{icon:p.t==='cave'?osmIco(osmK(p),0,c.ap,PI[p.n]&&PI[p.n].vis):ico(p.t,c.ap,PI[p.n]&&PI[p.n].vis)}).bindPopup('<b>'+(p.t==='cave'?'':TY[p.t][0]+' ')+esc(p.n)+(PI[p.n]&&PI[p.n].vis?' ✅':'')+'</b><br><small>'+esc(p.w)+'</small><br>'+esc(p.i)+(PI[p.n]&&PI[p.n].note?'<br>📝 '+esc(PI[p.n].note):'')+'<br><i>'+(O[p.n]?'Točan položaj (tvoj).':c.ap?'Položaj je približan, točan nađi gumbom Satelit.':'Koordinate provjerene.')+'</i><br>'+links(c.ap?null:c.la,c.lo,p.q)+'<br><a href="#" onclick="goT(0,'+i+');return false">🎯 Vodi me ovamo</a> · <a href="#" onclick="goD(0,'+i+');return false">📝 Bilješke i foto</a><br><a href="#" onclick="setP('+i+');return false">📍 Ja sam ovdje: spremi točan položaj</a>').addTo(cavesL)})}
+/* redom: tvoj položaj, OpenStreetMap, ugrađeni */
+var PM={},OSMS={};
+function pl(p){var o=O[p.n];if(o)return {la:o[0],lo:o[1],ap:0,s:'ti'};var m=PM[p.n];if(m)return {la:m.la,lo:m.lo,ap:0,s:'osm'};return {la:p.la,lo:p.lo,ap:p.ap,s:''}}
+function pVis(p){return !!(PI[p.n]&&PI[p.n].vis)}
+function pEl(h){var d=document.createElement('div');d.innerHTML=h;try{icWalk(d)}catch(e){}return d}
+function pAct(go,la,lo,q,a){var x=la!=null?la+','+lo:q;return '<div class="pa"><a class="pm" href="#" onclick="'+go+';return false">🎯 Vodi me</a><a href="https://www.google.com/maps/dir/?api=1&destination='+mq(x)+'" target="_blank" rel="noopener">➜ Navigacija</a><a href="https://www.google.com/maps?q='+mq(x)+'&t=k" target="_blank" rel="noopener">🛰 Satelit</a>'+a+'</div>'}
+function pHtml(i){var p=P[i],c=pl(p),k=osmK(p);return '<b>'+esc(p.n)+(pVis(p)?' ✅':'')+'</b><br><span class="otg" style="background:'+OT[k].c+'">'+OT[k].n+'</span>'+(p.f?' <span class="otg" style="background:#b45309">turističko mjesto</span>':'')+'<br><small>'+esc(p.w)+'</small><br>'+esc(p.i)+(PI[p.n]&&PI[p.n].note?'<br>📝 '+esc(PI[p.n].note):'')+'<br><i>'+(c.s==='ti'?'Točan položaj (tvoj).':c.s==='osm'?'Položaj iz OpenStreetMapa.':c.ap?'Položaj je približan, točan nađi gumbom Satelit.':'Položaj provjeren, točnost oko 100 m.')+'</i>'+pAct('goT(0,'+i+')',c.ap?null:c.la,c.lo,p.q,'<a href="#" onclick="goD(0,'+i+');return false">📝 Bilješke</a>')+'<a class="pl" href="#" onclick="setP('+i+');return false">Ja sam ovdje: spremi točan položaj</a>'}
+function pMk(i){var p=P[i],c=pl(p);return L.marker([c.la,c.lo],{icon:osmIco(osmK(p),p.f,c.ap,pVis(p),42),title:p.n,zIndexOffset:300}).bindPopup(function(){return pEl(pHtml(i))}).bindTooltip(esc(p.n),{permanent:true,direction:'bottom',offset:[0,19],className:'olb'})}
+function rP(){clReset()}
 function setP(i){if(!pos){toast('Prvo dodirni ⌖ da uhvatim tvoju lokaciju');return}
  if(confirm('Spremiti tvoju trenutnu lokaciju kao točan položaj za '+P[i].n+'?')){O[P[i].n]=[pos[0],pos[1]];S('ovr',O);rP();rC();toast('Točan položaj spremljen')}}
 
@@ -739,7 +792,7 @@ function stitch(kind,z,r,strict){var nx=r.x1-r.x0+1,ny=r.y1-r.y0+1,c=document.cr
 function demAt(lat,lon){var D=T3.dem;if(!D)return 0;var px=(mxT(lon,D.z)-D.x0)*256,py=(myT(lat,D.z)-D.y0)*256;px=Math.max(0,Math.min(D.w-1.001,px));py=Math.max(0,Math.min(D.h-1.001,py));
  var x=Math.floor(px),y=Math.floor(py),fx=px-x,fy=py-y,w=D.w,e=D.e;return e[y*w+x]*(1-fx)*(1-fy)+e[y*w+x+1]*fx*(1-fy)+e[(y+1)*w+x]*(1-fx)*fy+e[(y+1)*w+x+1]*fx*fy}
 function decodeDem(c,z,r){var im=c.getContext('2d').getImageData(0,0,c.width,c.height).data,n=c.width*c.height,e=new Float32Array(n),i;for(i=0;i<n;i++)e[i]=im[i*4]*256+im[i*4+1]+im[i*4+2]/256-32768;T3.dem={e:e,w:c.width,h:c.height,z:z,x0:r.x0,y0:r.y0}}
-var APPV='5.8',SRC3=localStorage.getItem('src3')||'auto',DGUS=['2024','2023','2022','2021_2022','2021'];
+var APPV='5.9',SRC3=localStorage.getItem('src3')||'auto',DGUS=['2024','2023','2022','2021_2022','2021'];
 function tmo(p,ms){return Promise.race([p,new Promise(function(_,rej){setTimeout(function(){rej(new Error('istek vremena'))},ms)})])}
 function dguGet(key,bb){var svc='https://geoportal.dgu.hr/services/inspire/orthophoto_'+key+'/wms';
  return tmo(fetch(svc+'?service=WMS&version=1.1.1&request=GetCapabilities').then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}),7000).then(function(x){
@@ -958,7 +1011,7 @@ $('eco').onclick=function(){var n=Date.now();if(n-ecoT<800)this.style.display='n
 function collectIds(a){var ids=[];a.forEach(function(o){(o.ph||[]).forEach(function(i){ids.push(i)})});return ids}
 function b64(b){return new Promise(function(r){var f=new FileReader();f.onload=function(){r(f.result)};f.readAsDataURL(b)})}
 function mkBackup(kind,i){var d={app:'pustolovina',v:1,t:Date.now()},ids=[];
- if(kind==='all'){d.izleti=J('izleti',[]);d.wps=W;d.pinfo=PI;d.ovr=O;d.staze=ST;d.cats=CATS;d.catov=CATO;d.izleti.forEach(function(x){ids=ids.concat(collectIds(x.s||[]))});ids=ids.concat(collectIds(W));Object.keys(PI).forEach(function(k){ids=ids.concat(collectIds([PI[k]]))})}
+ if(kind==='all'){d.izleti=J('izleti',[]);d.wps=W;d.pinfo=PI;d.ovr=O;d.staze=ST;d.osmfix=OSMF;d.cats=CATS;d.catov=CATO;d.izleti.forEach(function(x){ids=ids.concat(collectIds(x.s||[]))});ids=ids.concat(collectIds(W));Object.keys(PI).forEach(function(k){ids=ids.concat(collectIds([PI[k]]))})}
  else if(kind==='trip'){var x=J('izleti',[])[i];d.izleti=[x];ids=collectIds(x.s||[])}
  else{d.wps=W;d.cats=CATS;d.catov=CATO;ids=collectIds(W)}
  d.photos={};return Promise.all(ids.map(function(id){return pget(id).then(function(b){if(b)return b64(b).then(function(u){d.photos[id]=u})})})).then(function(){return d})}
@@ -972,6 +1025,7 @@ function importBackup(txt){var d;try{d=JSON.parse(txt)}catch(e){return toast('Da
  Object.keys(d.ovr||{}).forEach(function(k){if(!O[k])O[k]=d.ovr[k]});S('ovr',O);
  (d.staze||[]).forEach(function(x){if(!ST.some(function(y){return y.d===x.d&&y.n===x.n}))ST.push(x)});S('staze',ST);rI();
  (d.cats||[]).forEach(function(c){if(!CATS.some(function(x){return x.id===c.id}))CATS.push(c)});Object.keys(d.catov||{}).forEach(function(k){if(!CATO[k])CATO[k]=d.catov[k]});S('cats',CATS);S('catov',CATO);catApply();W.forEach(function(w){if(!TY[w.t])w.t='flag'});S('wps',W);
+ Object.keys(d.osmfix||{}).forEach(function(k){if(!OSMF[k])OSMF[k]=d.osmfix[k]});S('osmfix',OSMF);
  var ids=Object.keys(d.photos||{});
  return Promise.all(ids.map(function(id){return fetch(d.photos[id]).then(function(r){return r.blob()}).then(function(b){np++;return pput(id,b)})})).then(function(){rW();rP();rV();rT();toast('Uvezeno: '+nt+' izleta, '+nw+' zastavica, '+np+' fotografija')}).catch(function(){toast('Uvoz fotografija nije uspio.')})}
 function shareT(i){mkBackup('trip',i).then(function(d){saveFile(d,'pustolovina-izlet-'+new Date(d.izleti[0].d).toISOString().slice(0,10)+'.txt')})}
@@ -1080,7 +1134,7 @@ $('bSt').onclick=function(){close_();rStat();$('stt').style.display='block'};
 $('stx').onclick=function(){$('stt').style.display='none'};
 
 /* kompas na karti */
-function cmpUi(){var h=hdC!=null?hdC:(hd!=null?hd:null);if(h==null)return;$('cmpn').style.transform='rotate('+(-h)+'deg)';$('cmpd').textContent=dir8(h)+' '+Math.round(h)+'°';var e=document.querySelector('.me .mea');if(e)e.style.transform='rotate('+h+'deg)'}
+function cmpUi(){var h=hdC!=null?hdC:(hd!=null?hd:null);if(h==null)return;$('cmpn').style.transform='rotate('+(-h)+'deg)';$('cmpd').style.display='block';$('cmpd').textContent=dir8(h)+' '+Math.round(h)+'°';var e=document.querySelector('.me .mea');if(e)e.style.transform='rotate('+h+'deg)'}
 $('cmp').onclick=function(){cmpOn=false;startCompass();toast('Kompas uključen. Okreni telefon, a hodajući pokazuje smjer kretanja.')};
 if(!(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function'))startCompass();
 
@@ -1148,29 +1202,60 @@ try{if(!localStorage.getItem('pghint')){setTimeout(function(){toast('Povuci donj
 
 /* špilje i vodopadi iz OpenStreetMapa (isti podaci koje prikazuje OsmAnd) */
 function guessT(n){n=(n||'').toLowerCase();if(/špilj|spilj|jama|pećin|pecin|cave|grotta|grotte|spel/.test(n))return 'cave';if(/slap|vodopad|waterfall|cascata/.test(n))return 'fall';return 'flag'}
-var OSMC=J('osmc',[]),osmL=L.layerGroup().addTo(map);
-function osmZ(){var e=map.getContainer(),z=map.getZoom();if(e){e.classList[z>=14?'remove':'add']('zlo');e.classList[z<12?'add':'remove']('zfar');e.classList[z<10?'add':'remove']('zvf')}}
-map.on('zoomend',osmZ);
-function osmDraw(){osmL.clearLayers();OSMC.forEach(function(o,i){var k=osmK(o),nm=o.n||(OT[k].n+' (bez imena)');
- var m=L.marker([o.la,o.lo],{icon:osmIco(k,o.f,0,0,1),title:nm}).bindPopup('<b>'+esc(nm)+'</b><br><span class="otg" style="background:'+OT[k].c+'">'+OT[k].n+'</span>'+(o.f?' <span class="otg" style="background:#d97706">uređeno / turistički</span>':'')+'<br><small>OpenStreetMap · '+o.la.toFixed(5)+', '+o.lo.toFixed(5)+(o.ele?' · '+esc(o.ele)+' m':'')+'</small>'+(o.d?'<br>'+esc(o.d):'')+'<br>'+links(o.la,o.lo)+'<br><a href="#" onclick="goO('+i+');return false">🎯 Vodi me ovamo</a> · <a href="#" onclick="saveO('+i+');return false">🚩 Spremi kao zastavicu</a>');
- if(o.n)m.bindTooltip(esc(o.n),{permanent:true,direction:'bottom',offset:[0,14],className:'olb'});m.addTo(osmL)});osmZ()}
+var OSMC=J('osmc',[]);
+function osmZ(){var e=map.getContainer();if(e)e.classList[map.getZoom()>=15?'remove':'add']('zlo')}
+function oHtml(i){var o=OSMC[i],c=osmC(o),k=c.k,ud=k!=='fall',dm=[];if(parseFloat(o.dp)>0)dm.push('dubina '+esc(o.dp)+' m');if(parseFloat(o.ln)>0)dm.push('duljina '+esc(o.ln)+' m');if(o.ele)dm.push(esc(o.ele)+' m nad morem');
+ return '<b>'+esc(oNm(o,k))+'</b><br><span class="otg" style="background:'+OT[k].c+'">'+OT[k].n+'</span>'+(o.f?' <span class="otg" style="background:#b45309">turističko mjesto</span>':'')+(dm.length?'<br>'+dm.join(' · '):'')+(o.ac==='no'||o.ac==='private'?'<br><b>Pristup: '+(o.ac==='no'?'zabranjen':'samo uz dozvolu')+'</b>':'')+(c.w?'<br><small>'+c.w+'</small>':'')+(k==='pit'?'<br><small><b>Oprez:</b> ulaz je vjerojatno okomit, ne prilazi rubu.</small>':k==='unk'?'<br><small><b>Oprez:</b> može biti okomita jama. Prilazi polako.</small>':'')+(o.d?'<br>'+esc(o.d):'')+'<br><small>OpenStreetMap · '+o.la.toFixed(5)+', '+o.lo.toFixed(5)+'</small>'+pAct('goO('+i+')',o.la,o.lo,'','<a href="#" onclick="saveO('+i+');return false">🚩 Spremi</a>')+(ud&&o.id?'<small class="pl">'+(k==='unk'?'Znaš što je?':'Nije točno?')+' Označi: '+(k!=='cave'?'<a href="#" onclick="osmFix('+i+',\'cave\');return false">špilja</a>':'')+(k==='unk'?' · ':'')+(k!=='pit'?'<a href="#" onclick="osmFix('+i+',\'pit\');return false">jama</a>':'')+'</small>':'')}
+function oNm(o,k){return o.n||(k==='unk'?'Ulaz bez imena':OT[k].n+' bez imena')}
+function oMk(i){var o=OSMC[i],k=osmK(o),m=L.marker([o.la,o.lo],{icon:osmIco(k,o.f),title:oNm(o,k)}).bindPopup(function(){return pEl(oHtml(i))});if(o.n)m.bindTooltip(esc(o.n),{permanent:true,direction:'bottom',offset:[0,15],className:'olb'});return m}
+function osmFix(i,k){var o=OSMC[i];OSMF[o.id]=k;S('osmfix',OSMF);map.closePopup();clReset();osmInfo();toast('Označeno kao '+OT[k].n.toLowerCase())}
+/* ugrađena mjesta spoji s istim mjestom u OpenStreetMapu (točniji položaj, bez duplih ikona) */
+function osmMatch(){PM={};OSMS={};P.forEach(function(p){var b=null,bd=p.ap?5000:1200,ix=[];OSMC.forEach(function(o,i){if((o.t==='fall')!==(p.t==='fall')||!p.m.test(nrm((o.n||'')+' '+(o.x||''))))return;var d=map.distance([p.la,p.lo],[o.la,o.lo]);ix.push(i);if(d<bd){bd=d;b=o}});if(!b)return;PM[p.n]={la:b.la,lo:b.lo};ix.forEach(function(i){if(map.distance([b.la,b.lo],[OSMC[i].la,OSMC[i].lo])<200)OSMS[i]=1})})}
+function osmOn(i){return !OSMS[i]&&osmK(OSMC[i])!=='sink'}
+/* blizu smještene ikone skupi u krug s brojem; na većem zoomu se razdvoje */
+var clL=L.layerGroup().addTo(map),clS={},CLI=[],CLV={},CLMAX=18,clTm=0;
+function clR(z){return z>=16?14:z>=14?36:z>=12?48:58}
+function clItems(){var a=[];if($('ov0').checked)P.forEach(function(p,i){var c=pl(p);a.push({la:c.la,lo:c.lo,k:osmK(p),key:'p'+i,n:p.n})});
+ if($('ov3').checked)OSMC.forEach(function(o,i){if(!osmOn(i))return;var k=osmK(o);a.push({la:o.la,lo:o.lo,k:k,key:'o'+i,n:oNm(o,k)})});return a}
+function clMerge(src,z){var R=clR(z),out=src,pass=0,len;do{len=out.length;var g={},res=[];out.forEach(function(c){c.p=map.project([c.la,c.lo],z);c.u=0;var k=Math.floor(c.p.x/R)+'_'+Math.floor(c.p.y/R);(g[k]=g[k]||[]).push(c)});
+  out.forEach(function(c){if(c.u)return;c.u=1;var gx=Math.floor(c.p.x/R),gy=Math.floor(c.p.y/R),m=c.m,la=c.la*m.length,lo=c.lo*m.length,hit=false;
+   for(var dx=-1;dx<2;dx++)for(var dy=-1;dy<2;dy++)(g[(gx+dx)+'_'+(gy+dy)]||[]).forEach(function(o){if(o.u)return;var x=o.p.x-c.p.x,y=o.p.y-c.p.y;if(x*x+y*y<R*R){o.u=1;hit=true;la+=o.la*o.m.length;lo+=o.lo*o.m.length;m=m.concat(o.m)}});
+   res.push(hit?{m:m,la:la/m.length,lo:lo/m.length}:{m:c.m,la:c.la,lo:c.lo})});out=res}while(out.length<len&&++pass<4);return out}
+function clAt(z){z=Math.max(5,Math.min(CLMAX,Math.round(z)));if(CLV[z])return CLV[z];return CLV[z]=clMerge(z>=CLMAX?CLI.map(function(x,i){return {m:[i],la:x.la,lo:x.lo}}):clAt(z+1),z)}
+function clTxt(m){var n={};m.forEach(function(i){n[CLI[i].k]=(n[CLI[i].k]||0)+1});return n}
+function clIco(c){var n=c.m.length,ct=clTxt(c.m),a=0,g=[],sz=n<10?42:n<50?48:n<200?54:60;['cave','pit','unk','fall'].forEach(function(k){if(!ct[k])return;var e=a+ct[k]/n*360;g.push(OT[k].c+' '+a.toFixed(1)+'deg '+e.toFixed(1)+'deg');a=e});
+ return L.divIcon({className:'',html:'<div class="clb" style="width:'+sz+'px;height:'+sz+'px;background:conic-gradient('+g.join(',')+')"><b>'+n+'</b></div>',iconSize:[sz,sz],iconAnchor:[sz/2,sz/2],popupAnchor:[0,-sz/2]})}
+function clMk(c){var ct=clTxt(c.m),t=[];[['cave','špilja'],['pit','jama'],['unk','nepoznato'],['fall','vodopad']].forEach(function(x){if(ct[x[0]])t.push(x[1]+': '+ct[x[0]])});
+ return L.marker([c.la,c.lo],{icon:clIco(c),title:c.m.length+' mjesta ('+t.join(', ')+')',zIndexOffset:100}).on('click',function(){clTap(c)})}
+function clTap(c){var z=map.getZoom(),f=c.m[0],sz=0;for(var k=z+1;k<=CLMAX-1;k++){var q=clAt(k).filter(function(x){return x.m.indexOf(f)>=0})[0];if(!q||q.m.length<c.m.length){sz=k;break}}
+ if(!sz)return clList(c);var b=L.latLngBounds(c.m.map(function(i){return [CLI[i].la,CLI[i].lo]})),bz=map.getBoundsZoom(b,false,L.point(90,380));map.flyTo(b.getCenter(),Math.max(sz,Math.min(bz,16)),{duration:.7})}
+function clList(c){L.popup({offset:[0,-16]}).setLatLng([c.la,c.lo]).setContent('<b>'+c.m.length+' mjesta jedno uz drugo</b>'+c.m.slice(0,12).map(function(i){var x=CLI[i];return '<br><a href="#" onclick="clGo('+i+');return false"><span class="otg" style="background:'+OT[x.k].c+'">'+OT[x.k].n+'</span> '+esc(x.n)+'</a>'}).join('')).openOn(map)}
+function clGo(i){var x=CLI[i],n=+x.key.slice(1);L.popup().setLatLng([x.la,x.lo]).setContent(pEl(x.key[0]==='p'?pHtml(n):oHtml(n))).openOn(map)}
+function clDraw(){var z=map.getZoom(),b=map.getBounds().pad(.2),nx={};clAt(z).forEach(function(c){if(!b.contains([c.la,c.lo]))return;var one=c.m.length===1,x=CLI[c.m[0]],key=one?x.key:c.m.length+'_'+x.key;nx[key]=1;if(clS[key])return;var n=+x.key.slice(1);clS[key]=(one?(x.key[0]==='p'?pMk(n):oMk(n)):clMk(c)).addTo(clL)});
+ Object.keys(clS).forEach(function(k){if(!nx[k]){clL.removeLayer(clS[k]);delete clS[k]}});osmZ()}
+function clNow(){clTm=0;osmMatch();CLI=clItems();CLV={};clL.clearLayers();clS={};clDraw()}
+function clReset(){if(!clTm)clTm=setTimeout(clNow,0)}
+map.on('moveend',clDraw);
+function osmDraw(){clReset()}
 function goO(i){var o=OSMC[i];setT(o.la,o.lo,o.n||OT[osmK(o)].n)}
 function saveO(i){var o=OSMC[i];if(W.some(function(w){return Math.abs(w.la-o.la)<1e-5&&Math.abs(w.lo-o.lo)<1e-5})){toast('Već je među tvojim zastavicama.');return}W.push({n:o.n||OT[osmK(o)].n,t:o.t==='fall'?'fall':'cave',la:o.la,lo:o.lo});S('wps',W);rW();map.closePopup();toast('Spremljeno kao zastavica')}
-function osmInfo(){var cn={cave:0,pit:0,fall:0};OSMC.forEach(function(o){cn[osmK(o)]++});var t=J('osmt',0);
- $('osms').textContent=OSMC.length?OSMC.length+' mjesta (špilje '+cn.cave+', jame '+cn.pit+', vodopadi '+cn.fall+')'+(t?' · '+new Date(t).toLocaleDateString('hr-HR'):''):'još nije učitano';
+function osmInfo(){var cn={cave:0,pit:0,fall:0,unk:0,sink:0},t=J('osmt',0);OSMC.forEach(function(o){cn[osmK(o)]++});
+ $('osms').textContent=OSMC.length?(OSMC.length-cn.sink)+' mjesta: špilje '+cn.cave+', jame '+cn.pit+', nepoznata vrsta '+cn.unk+', vodopadi '+cn.fall+(t?' · '+new Date(t).toLocaleDateString('hr-HR'):''):'još nije učitano';
  var c=pos||[map.getCenter().lat,map.getCenter().lng];
- $('osmn').innerHTML=OSMC.length?'<div class="it"><small>Najbliže '+(pos?'tebi':'sredini karte')+':</small></div>'+OSMC.map(function(o,i){return {o:o,i:i,d:map.distance(c,[o.la,o.lo])}}).filter(function(x){var q=csq();return !q||(x.o.n||'').toLowerCase().indexOf(q)>=0}).sort(function(a,b){return a.d-b.d}).slice(0,csq()?15:5).map(function(x){var kk=osmK(x.o),nm=x.o.n||(OT[kk].n+' (bez imena)');return '<div class="it"><span><b>'+esc(nm)+'</b> <span class="otg" style="background:'+OT[kk].c+'">'+OT[kk].n+'</span><br><small>'+(x.d>=1000?fmt(x.d/1000,1)+' km':Math.round(x.d)+' m')+'</small></span><button onclick="close_();goO('+x.i+')">Vodi me</button></div>'}).join(''):''}
-function osmLoad(){$('osms').textContent='Učitavam…';
+ $('osmn').innerHTML=OSMC.length?'<div class="it"><small>Najbliže '+(pos?'tebi':'sredini karte')+':</small></div>'+OSMC.map(function(o,i){return {o:o,i:i,d:map.distance(c,[o.la,o.lo])}}).filter(function(x){var q=nrm(csq());return osmK(x.o)!=='sink'&&(!q||nrm(x.o.n).indexOf(q)>=0)}).sort(function(a,b){return a.d-b.d}).slice(0,csq()?15:5).map(function(x){var kk=osmK(x.o),nm=oNm(x.o,kk);return '<div class="it"><span><b>'+esc(nm)+'</b> <span class="otg" style="background:'+OT[kk].c+'">'+OT[kk].n+'</span><br><small>'+(x.d>=1000?fmt(x.d/1000,1)+' km':Math.round(x.d)+' m')+'</small></span><button onclick="close_();goO('+x.i+')">Vodi me</button></div>'}).join(''):''}
+function osmLoad(qt){qt=qt===true;$('osms').textContent='Učitavam…';
  var q='[out:json][timeout:30];(node["natural"="cave_entrance"](44.7,13.4,45.6,14.6);node["natural"="sinkhole"](44.7,13.4,45.6,14.6);node["waterway"="waterfall"](44.7,13.4,45.6,14.6););out body;',eps=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
  function tryE(k){if(k>=eps.length)return Promise.reject(new Error('mreža'));return fetch(eps[k],{method:'POST',body:'data='+encodeURIComponent(q),headers:{'Content-Type':'application/x-www-form-urlencoded'}}).then(function(r){if(!r.ok)throw new Error('http');return r.json()}).catch(function(){return tryE(k+1)})}
- tryE(0).then(function(d){OSMC=(d.elements||[]).filter(function(e){return e.lat!=null&&e.lon!=null}).map(function(e){var tg=e.tags||{};return {id:e.id,n:tg.name||tg['name:hr']||'',t:tg.waterway==='waterfall'?'fall':'cave',k:tg.natural==='sinkhole'?'pit':(tg.waterway==='waterfall'?'fall':(/vertical|pit|shaft/i.test((tg['cave:type']||'')+(tg.cave_entrance||'')+(tg.entrance||''))?'pit':'')),f:(tg.tourism||tg.fee==='yes'||tg.opening_hours)?1:0,la:+(+e.lat).toFixed(6),lo:+(+e.lon).toFixed(6),d:tg.description||tg.note||'',ele:tg.ele||''}});
-  S('osmc',OSMC);S('osmt',Date.now());osmDraw();osmInfo();toast('Učitano: '+OSMC.length+' mjesta iz OpenStreetMapa')}).catch(function(){osmInfo();toast('Ne mogu dohvatiti podatke. Provjeri internet i pokušaj ponovno.')})}
+ tryE(0).then(function(d){OSMC=(d.elements||[]).filter(function(e){return e.lat!=null&&e.lon!=null}).map(function(e){var tg=e.tags||{};return {id:e.id,n:tg.name||tg['name:hr']||tg.loc_name||'',x:[tg['name:hr'],tg.alt_name,tg.loc_name,tg['name:sl'],tg['name:it']].filter(function(v){return v&&v!==tg.name}).join(' '),t:tg.waterway==='waterfall'?'fall':'cave',s:tg.sinkhole||(tg.natural==='sinkhole'?'-':''),dp:tg.depth||tg['cave:depth']||'',ln:tg.length||tg['cave:length']||'',ac:tg.access||'',f:(tg.tourism||tg.fee==='yes'||tg.opening_hours)?1:0,la:+(+e.lat).toFixed(6),lo:+(+e.lon).toFixed(6),d:tg.description||tg.note||'',ele:tg.ele||''}});
+  S('osmc',OSMC);S('osmt',Date.now());S('osmv',2);osmDraw();osmInfo();rC();toast(qt?'Popis špilja i jama je osvježen':'Učitano: '+OSMC.filter(function(o){return osmK(o)!=='sink'}).length+' mjesta iz OpenStreetMapa')}).catch(function(){osmInfo();if(!qt)toast('Ne mogu dohvatiti podatke. Provjeri internet i pokušaj ponovno.')})}
 function osmGpx(){var x='<?xml version="1.0" encoding="UTF-8"?><gpx version="1.1" creator="Pustolovina" xmlns="http://www.topografix.com/GPX/1/1">';
- OSMC.forEach(function(o){var nm=o.n||OT[osmK(o)].n;x+='<wpt lat="'+o.la+'" lon="'+o.lo+'"><name>'+esc(nm)+'</name><desc>'+esc(OT[osmK(o)].n+' (OpenStreetMap)'+(o.d?' · '+o.d:''))+'</desc></wpt>'});return x+'</gpx>'}
+ OSMC.forEach(function(o){if(osmK(o)==='sink')return;var nm=oNm(o,osmK(o));x+='<wpt lat="'+o.la+'" lon="'+o.lo+'"><name>'+esc(nm)+'</name><desc>'+esc(OT[osmK(o)].n+' (OpenStreetMap)'+(o.d?' · '+o.d:''))+'</desc></wpt>'});return x+'</gpx>'}
 $('bOsm').onclick=osmLoad;
 $('bOsx').onclick=function(){if(!OSMC.length)return toast('Prvo učitaj špilje (gumb Učitaj).');var b=new Blob([osmGpx()],{type:'application/gpx+xml'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='pustolovina-spilje-istra.gpx';a.click();toast('Spremljeno u Preuzimanja. U OsmAndu: uvezi datoteku u Favorites.')};
-$('ov3').onchange=function(){if(this.checked){osmL.addTo(map);olg.addTo(map)}else{map.removeLayer(osmL);olg.remove()}};
-var olg=L.control({position:'bottomright'});olg.onAdd=function(){var d=L.DomUtil.create('div','olg cl');d.innerHTML='<div class="ol1">ℹ Legenda</div><div class="ol2">'+['cave','pit','fall'].map(function(k){return '<div><i style="background:'+OT[k].c+'"></i>'+OT[k].n+'</div>'}).join('')+'<div><i style="background:#fff;border-color:#fbbf24"></i>žuti obrub = uređeno</div><div><i style="background:#fff;border-style:dashed"></i>isprekidano = približan položaj</div></div>';L.DomEvent.disableClickPropagation(d);d.onclick=function(){d.classList.toggle('cl')};return d};olg.addTo(map);
+$('ov3').onchange=clReset;
+var olg=L.control({position:'bottomright'});olg.onAdd=function(){var d=L.DomUtil.create('button','olg');d.type='button';d.textContent='ℹ Legenda';L.DomEvent.disableClickPropagation(d);d.onclick=function(){var p=$('olp'),o=p.style.display==='block';$('lyp').style.display='none';p.style.display=o?'none':'block'};return d};olg.addTo(map);
+(function(){function r(h,t){return '<div class="olr">'+h+'<span>'+t+'</span></div>'}function ic(k,c){return '<div class="oi '+(c||'')+'" style="--c:'+OT[k].c+';width:28px;height:28px"><svg viewBox="0 0 24 24" width="18" height="18">'+OT[k].g+'</svg></div>'}
+ $('olp').innerHTML='<b>Legenda</b>'+r(ic('cave'),'<b>Špilja</b><small>pretežno vodoravna</small>')+r(ic('pit'),'<b>Jama</b><small>pretežno okomita, opasan rub</small>')+r(ic('unk'),'<b>Vrsta nepoznata</b><small>može biti i jama, oprez</small>')+r(ic('fall'),'<b>Vodopad</b>')+r('<div class="clb" style="width:28px;height:28px;background:conic-gradient('+OT.cave.c+' 0 120deg,'+OT.pit.c+' 0)"><b style="font-size:11px">9</b></div>','<b>Više mjesta</b><small>dodirni da se razdvoje</small>')+r(ic('cave','fee'),'<b>Žuti obrub</b><small>turističko mjesto</small>')+r(ic('cave','ap'),'<b>Isprekidano</b><small>približan položaj</small>')})();
 osmDraw();
 
 /* SMS kontakt za hitne slučajeve */
@@ -1400,7 +1485,7 @@ $('tmx').onclick=function(){$('tm').style.display='none'};
 function showT(i){var x=J('izleti',[])[i];viewL.clearLayers();var p=L.polyline(x.p.map(ll),{color:'#e67e22',weight:5}).addTo(viewL);map.fitBounds(p.getBounds());stL.clearLayers();drawStops(x.s||[],3,i);close_()}
 function expT(i){var x=J('izleti',[])[i];dl(x.p,'izlet-'+new Date(x.d).toISOString().slice(0,10)+'.gpx')}
 function delT(i){var h=J('izleti',[]);if(confirm('Obrisati izlet?')){h.splice(i,1);S('izleti',h);rT()}}
-function rC(){$('cl').innerHTML=cOrd().map(function(i){var p=P[i],c=pl(p),d=pos?' · '+fmt(map.distance(pos,[c.la,c.lo])/1000,1)+' km':'';var kk=p.t==='cave'?osmK(p):'';return '<div class="it" onclick="goC('+i+')"><span><b>'+(kk?'':TY[p.t][0]+' ')+esc(p.n)+(PI[p.n]&&PI[p.n].vis?' ✅':'')+'</b>'+(kk?' <span class="otg" style="background:'+OT[kk].c+'">'+OT[kk].n+'</span>':'')+'<br><small>'+(c.ap?'približan položaj':'točan položaj')+d+'</small></span></div>'}).join('')+X.filter(function(x){var q=csq();return !q||x[0].toLowerCase().indexOf(q)>=0}).map(function(x){return '<div class="it"><span><b>💧 '+esc(x[0])+'</b><br><small>'+esc(x[1])+' · nije na karti</small></span><a href="https://www.google.com/maps?q='+mq(x[0]+' Istra')+'&t=k" target="_blank" rel="noopener" style="flex:none;font-size:13px;color:inherit">🛰 Pronađi</a></div>'}).join('')}
+function rC(){$('cl').innerHTML=cOrd().map(function(i){var p=P[i],c=pl(p),d=pos?' · '+fmt(map.distance(pos,[c.la,c.lo])/1000,1)+' km':'';var kk=osmK(p);return '<div class="it" onclick="goC('+i+')"><span><b>'+(kk?'':TY[p.t][0]+' ')+esc(p.n)+(PI[p.n]&&PI[p.n].vis?' ✅':'')+'</b>'+(kk?' <span class="otg" style="background:'+OT[kk].c+'">'+OT[kk].n+'</span>':'')+'<br><small>'+(c.ap?'približan položaj':'položaj provjeren')+d+'</small></span></div>'}).join('')+X.filter(function(x){var q=nrm(csq());return !q||nrm(x[0]).indexOf(q)>=0}).map(function(x){return '<div class="it"><span><b>💧 '+esc(x[0])+'</b><br><small>'+esc(x[1])+' · nije na karti</small></span><a href="https://www.google.com/maps?q='+mq(x[0]+' Istra')+'&t=k" target="_blank" rel="noopener" style="flex:none;font-size:13px;color:inherit">🛰 Pronađi</a></div>'}).join('')}
 function goC(i){close_();var c=pl(P[i]);map.flyTo([c.la,c.lo],c.ap?13:16,{duration:1.4})}
 $('bDr').onclick=function(){rT();rC();rW();rS();rK();rV();$('wxon').checked=wxOn;wxChk();osmInfo();$('dr').style.display='block'};
 $('drx').onclick=close_;
@@ -1416,13 +1501,14 @@ if('serviceWorker' in navigator)addEventListener('load',function(){navigator.ser
 /* slojevi karte (čipovi) i prikaz na karti */
 var BL=[osm,topo,sat,voy,drk];
 function setBase(i){BL.forEach(function(l,k){if(k===i){if(!map.hasLayer(l))l.addTo(map)}else if(map.hasLayer(l))map.removeLayer(l)});[].forEach.call(document.querySelectorAll('#lyp .chip[data-b]'),function(c){c.classList.toggle('on',+c.dataset.b===i)});try{document.body.classList.toggle('dk',i===4)}catch(e){};try{localStorage.setItem('base',i)}catch(e){}}
-$('bLy').onclick=function(){var p=$('lyp');try{document.querySelector('.olg').classList.add('cl')}catch(e){}p.style.display=p.style.display==='flex'?'none':'flex'};
+$('bLy').onclick=function(){var p=$('lyp');$('olp').style.display='none';p.style.display=p.style.display==='flex'?'none':'flex'};
 [].forEach.call(document.querySelectorAll('#lyp .chip[data-b]'),function(c){c.onclick=function(){setBase(+c.dataset.b);$('lyp').style.display='none'}});
-map.on('click',function(){$('lyp').style.display='none'});
+map.on('click',function(){$('lyp').style.display='none';$('olp').style.display='none'});
 function ovSet(k,on,save){var l=k==='h'?hill:trl;if(on&&!map.hasLayer(l))l.addTo(map);if(!on&&map.hasLayer(l))map.removeLayer(l);$(k==='h'?'ovH':'ovW').classList.toggle('on',on);if(save)try{localStorage.setItem('ov'+k,on?1:0)}catch(e){}}
 $('ovH').onclick=function(){ovSet('h',!map.hasLayer(hill),1)};$('ovW').onclick=function(){ovSet('w',!map.hasLayer(trl),1)};
 try{var bs=localStorage.getItem('base'),b0=(bs==null||!localStorage.getItem('bmig'))?3:+bs;localStorage.setItem('bmig','1');if(b0>=0&&b0<5)setBase(b0);if(localStorage.getItem('ovh')==='1')ovSet('h',1);if(localStorage.getItem('ovw')==='1')ovSet('w',1)}catch(e){}
-[[cavesL,'ov0'],[wpL,'ov1'],[impL,'ov2']].forEach(function(p){$(p[1]).onchange=function(){if(this.checked)p[0].addTo(map);else map.removeLayer(p[0])}});
+$('ov0').onchange=clReset;
+[[wpL,'ov1'],[impL,'ov2']].forEach(function(p){$(p[1]).onchange=function(){if(this.checked)p[0].addTo(map);else map.removeLayer(p[0])}});
 
 /* emoji -> moderne SVG ikone */
 /* EM je definiran na početku skripte */
@@ -1449,24 +1535,24 @@ $('bPg2').onclick=function(){close_();pgSet(true)};
 
 /* v5.4: pretraga, blizina, provjera "jesi li ok", upozorenje o karti */
 function csq(){var e=$('csr');return e?e.value.trim().toLowerCase():''}
-function cOrd(){var q=csq(),a=[];P.forEach(function(p,i){if(q&&p.n.toLowerCase().indexOf(q)<0)return;var c=pl(p);a.push({i:i,d:pos?map.distance(pos,[c.la,c.lo]):i})});a.sort(function(x,y){return x.d-y.d});return a.map(function(x){return x.i})}
+function cOrd(){var q=csq(),a=[];q=nrm(q);P.forEach(function(p,i){if(q&&nrm(p.n).indexOf(q)<0)return;var c=pl(p);a.push({i:i,d:pos?map.distance(pos,[c.la,c.lo]):i})});a.sort(function(x,y){return x.d-y.d});return a.map(function(x){return x.i})}
 $('csr').oninput=function(){rC();osmInfo()};
 var bnrT=0;function bnr(m){$('alt').textContent=m;$('al').style.display='flex';clearTimeout(bnrT);bnrT=setTimeout(function(){$('al').style.display='none'},12000)}
 /* blizina */
 var pxSeen={},pxLast=0,pxCur=null;
 function prox(c){var now=Date.now();if(now-pxLast<5000||(c.accuracy||99)>40||$('px').style.display==='flex')return;pxLast=now;var here=[c.latitude,c.longitude],best=null,bd=1e9;
  P.forEach(function(p,i){var q=pl(p);if(q.ap||(PI[p.n]&&PI[p.n].vis)||pxSeen['p'+i])return;var d=map.distance(here,[q.la,q.lo]);if(d<55&&d<bd){bd=d;best={k:'p'+i,n:p.n,f:function(){PI[p.n]=PI[p.n]||{};PI[p.n].vis=Date.now();S('pinfo',PI);rP();rC()}}}});
- OSMC.forEach(function(o,i){if(pxSeen['o'+i])return;var d=map.distance(here,[o.la,o.lo]);if(d<45&&d<bd){bd=d;var k=osmK(o);best={k:'o'+i,n:o.n||OT[k].n,f:function(){if(!W.some(function(w){return Math.abs(w.la-o.la)<1e-5&&Math.abs(w.lo-o.lo)<1e-5}))W.push({n:o.n||OT[k].n,t:o.t==='fall'?'fall':'cave',la:o.la,lo:o.lo,vis:Date.now()});else W.forEach(function(w){if(Math.abs(w.la-o.la)<1e-5&&Math.abs(w.lo-o.lo)<1e-5)w.vis=Date.now()});S('wps',W);rW()}}}});
+ OSMC.forEach(function(o,i){if(pxSeen['o'+i]||!osmOn(i))return;var d=map.distance(here,[o.la,o.lo]);if(d<45&&d<bd){bd=d;var k=osmK(o);best={k:'o'+i,n:o.n||OT[k].n,f:function(){if(!W.some(function(w){return Math.abs(w.la-o.la)<1e-5&&Math.abs(w.lo-o.lo)<1e-5}))W.push({n:o.n||OT[k].n,t:o.t==='fall'?'fall':'cave',la:o.la,lo:o.lo,vis:Date.now()});else W.forEach(function(w){if(Math.abs(w.la-o.la)<1e-5&&Math.abs(w.lo-o.lo)<1e-5)w.vis=Date.now()});S('wps',W);rW()}}}});
  if(best){pxSeen[best.k]=1;pxCur=best;$('pxt').textContent='📍 Blizu si: '+best.n;$('px').style.display='flex';try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}}}
 $('pxy').onclick=function(){if(pxCur)pxCur.f();$('px').style.display='none';toast('Označeno kao posjećeno ✅')};
 $('pxn').onclick=function(){$('px').style.display='none'};
 /* provjera jesi li ok */
 var CKI=+(localStorage.getItem('cki')||0),ckLast=Date.now(),ckAsk=0,ckT=0,ckBeep=0;
 $('cki').value=String(CKI);
-$('cki').onchange=function(){CKI=+this.value;try{localStorage.setItem('cki',CKI)}catch(e){}ckLast=Date.now();toast(CKI?'Provjera svakih '+CKI+' min tijekom snimanja':'Provjera isključena')};
+$('cki').onchange=function(){CKI=+this.value;try{localStorage.setItem('cki',CKI)}catch(e){}ckLast=Date.now();if(CKI&&!SMSN)$('bSmc').onclick();toast(CKI?'Provjera svakih '+CKI+' min tijekom snimanja':'Provjera isključena')};
 function ckOk(){ckLast=Date.now();ckAsk=0;clearInterval(ckBeep);$('ckm').style.display='none';$('cksms').style.display='none';$('ckt').textContent='Jesi li ok?';$('cks').textContent='Dodirni ako je sve u redu.';$('ckok').style.display='block';$('ckhelp').style.display='block'}
 function ckSmsBody(){var p=pos;return 'Nisam odgovorio na provjeru u aplikaciji Pustolovina. '+(p?'Zadnja lokacija: https://maps.google.com/?q='+p[0].toFixed(5)+','+p[1].toFixed(5)+' ('+new Date(posT||Date.now()).toLocaleTimeString('hr-HR',{hour:'2-digit',minute:'2-digit'})+')':'Lokacija nije poznata.')+' Molim te nazovi me, a ako se ne javim, zovi 112/HGSS.'}
-function ckSend(){if(!SMSN){toast('Postavi broj kontakta u izborniku.');return}location.href='sms:'+SMSN+'?body='+encodeURIComponent(ckSmsBody())}
+function ckSend(){if(!SMSN){toast('Postavi broj kontakta na SOS ekranu.');return}location.href='sms:'+SMSN+'?body='+encodeURIComponent(ckSmsBody())}
 function ckShow(){ckAsk=Date.now();$('ckm').style.display='flex';var f=function(){try{navigator.vibrate&&navigator.vibrate([500,200,500])}catch(e){}try{beep()}catch(e){}};f();clearInterval(ckBeep);ckBeep=setInterval(f,8000);
  try{if(window.Notification&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.ready.then(function(r){r.showNotification('Pustolovina: jesi li ok?',{body:'Otvori aplikaciju i potvrdi.',vibrate:[300,150,300],tag:'ck'})})}catch(e){}}
 $('ckok').onclick=ckOk;
@@ -1476,7 +1562,18 @@ setInterval(function(){if(!CKI||!run)return;var n=Date.now();
  if(!ckAsk&&n-ckLast>CKI*60000)ckShow();
  else if(ckAsk&&n-ckAsk>180000&&$('cksms').style.display==='none'){$('ckt').textContent='Nema odgovora';$('cks').textContent='Pripremam SMS kontaktu s tvojom lokacijom. Dodirni Pošalji.';$('ckok').textContent='✓ Ipak sam ok';$('cksms').style.display='block';ckSend()}},15000);
 
-$('bUpd').onclick=function(){toast('Osvježavam…');var d=[];try{if(navigator.serviceWorker)d.push(navigator.serviceWorker.getRegistrations().then(function(r){return Promise.all(r.map(function(x){return x.unregister()}))}))}catch(e){}try{if(window.caches)d.push(caches.keys().then(function(k){return Promise.all(k.map(function(x){return caches.delete(x)}))}))}catch(e){}Promise.all(d).catch(function(){}).then(function(){location.href=location.pathname+'?u='+Date.now()})};
+/* nova verzija: provjeri prije nego što išta diraš, da bez interneta aplikacija ostane cijela */
+function verGt(a,b){a=a.split('.');b=b.split('.');for(var i=0;i<3;i++){var x=+(a[i]||0),y=+(b[i]||0);if(x!==y)return x>y}return false}
+function verChk(){return fetch('index.html',{method:'HEAD',cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return fetch('index.html',{cache:'no-store'})}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var m=t.match(/APPV='([\d.]+)'/);if(!m)throw 0;return m[1]})}
+$('bUpd').onclick=function(){if(run){toast('Prvo pauziraj snimanje.');return}$('upds').textContent='Provjeravam…';verChk().then(function(v){if(verGt(v,APPV)){toast('Učitavam verziju '+v);setTimeout(function(){location.reload()},600)}else $('upds').textContent='Imaš najnoviju verziju ('+APPV+').'}).catch(function(){$('upds').textContent='Nema interneta. Ništa nije promijenjeno.'})};
+$('upy').onclick=function(){if(run){toast('Prvo pauziraj snimanje.');return}location.reload()};
+$('upn').onclick=function(){$('upb').style.display='none'};
+if(/^https?:$/.test(location.protocol))setTimeout(function(){if(navigator.onLine===false)return;verChk().then(function(v){if(verGt(v,APPV)&&!run){$('upt').textContent='Nova verzija '+v+' je spremna';$('upb').style.display='flex'}}).catch(function(){})},8000);
+/* stariji popis iz OpenStreetMapa nema podatke za razlikovanje: osvježi ga jednom sam */
+if(OSMC.length&&J('osmv',0)<2)setTimeout(function(){if(navigator.onLine!==false&&!run)osmLoad(true)},4000);
+/* visina donje trake: da se izvor karte i mjerilo ne sakriju iza nje */
+function bhFix(){var h=$('bar').offsetHeight;if(h)document.documentElement.style.setProperty('--bh',(h+12)+'px')}
+bhFix();addEventListener('resize',bhFix);if(window.ResizeObserver)new ResizeObserver(bhFix).observe($('bar'));
 </script>
 </body>
 </html>
